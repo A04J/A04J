@@ -12,7 +12,7 @@
 
 
 <p align="center">
-  <img src="./banner.png" width="100%" alt="AJ Banner">
+  <img src="./banner(1).png" width="100%" alt="AJ Banner">
 </p>
 
 <h1 align="left">Hola, soy AJ 👋</h1>
